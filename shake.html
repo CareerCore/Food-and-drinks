@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shake</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+background: linear-gradient(135deg, #FFF9C4, #FFF176, #FFD54F);
+}
+.page {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 40px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: forestgreen;
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav a {
+    color: forestgreen;
+    text-decoration: none;
+}
+
+.title {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+.cup-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 400px;
+}
+
+.cup {
+    width: 250px;
+    filter: drop-shadow(30px 30px 20px rgba(0, 0, 0, 0.3));
+    z-index: 10;
+    pointer-events: none;
+    width: 300px;
+    height: 300px;        
+    object-fit: contain;  
+    
+}
+
+
+
+.flavor-track {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    gap: 25px;
+
+    width: 100%;
+    padding: 20px 200px;
+
+    overflow-x: hidden ;
+    scroll-behavior:smooth;
+
+    align-items: center;
+}
+
+.flavor-track::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    width: 110px;
+    transition: 0.1s ease;
+    cursor: pointer;
+}
+
+.card img {
+    width: 90px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card.active {
+    transform: scale(1.08);
+}
+
+.info {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.bottom-ui {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 260px;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: forestgreen;
+}
+
+.cart {
+    border: none;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 16px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #fff176, #fbc02d);
+    color: #2e7d32;
+    cursor: pointer;
+}
+.cart:hover {
+transform: scale(1.05);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<header class="header">
+    <div class="logo">F&D</div>
+    <nav class="nav">
+        <a href="index.html">HOME</a>
+        <a href="mainmenu.html">MENU</a>
+        <a href="cart.html">CART</a>
+
+    </nav>
+</header>
+
+<div class="title">Choose your flavour</div>
+
+<div class="cup-wrapper">
+
+    <div class="flavor-track" id="track">
+
+        <div class="card active" data-flavor="blueberry" data-name="Blueberry Shake" data-price="Rs.350">
+            <img src="WhatsApp Image 2026-04-20 at 4.21.07 PM (3).jpeg">
+        </div>
+
+        <div class="card" data-flavor="banana" data-name="Banana Shake" data-price="Rs.300">
+            <img src="WhatsApp Image 2026-04-20 at 4.21.07 PM (2).jpeg">
+        </div>
+
+        <div class="card" data-flavor="chocolate" data-name="Chocolate Shake" data-price="Rs.300">
+            <img src="WhatsApp Image 2026-04-20 at 4.21.07 PM (1).jpeg">
+        </div>
+
+        <div class="card" data-flavor="strawberry" data-name="Strawberry Shake" data-price="Rs.410">
+            <img src="WhatsApp Image 2026-04-20 at 4.21.07 PM.jpeg">
+        </div>
+
+        <div class="card" data-flavor="peanut butter" data-name="Peanut Butter Shake" data-price="Rs.400">
+            <img src="WhatsApp Image 2026-04-20 at 4.21.06 PM (2).jpeg">
+        </div>
+
+        <div class="card" data-flavor="nutella" data-name="Nutella Shake" data-price="Rs.550">
+            <img src="WhatsApp Image 2026-04-20 at 4.21.06 PM (1).jpeg">
+        </div>
+
+        <div class="card" data-flavor="oreo" data-name="Oreo Shake" data-price="Rs.350">
+            <img src="WhatsApp Image 2026-04-20 at 4.21.06 PM.jpeg">
+        </div>
+
+        <div class="card" data-flavor="coffee" data-name="Coffee Shake" data-price="Rs.450">
+            <img src="WhatsApp Image 2026-04-20 at 4.21.05 PM.jpeg">
+        </div>
+
+    </div>
+
+    <img class="cup" id="cup">
+
+</div>
+
+<div class="info">
+    <h2 id="name">Blueberry Shake</h2>
+</div>
+
+<div class="bottom-ui">
+    <div class="price" id="price">Rs.350</div>
+    <button class="cart">Add to Cart</button>
+</div>
+
+</div>
+
+<script>
+
+const track = document.getElementById("track");
+const cards = document.querySelectorAll(".card");
+const cup = document.getElementById("cup");
+
+const nameEl = document.getElementById("name");
+const priceEl = document.getElementById("price");
+
+let activeCard = cards[0];
+let isScrolling;
+
+const cupImages = {
+    blueberry: "WhatsApp_Image_2026-04-20_at_4.21.08_PM__2_-removebg-preview.png",
+    banana: "WhatsApp_Image_2026-04-20_at_4.21.09_PM__2_-removebg-preview.png",
+    chocolate: "WhatsApp_Image_2026-04-20_at_4.21.11_PM__2_-removebg-preview.png",
+    strawberry: "WhatsApp_Image_2026-04-20_at_4.21.11_PM__1_-removebg-preview.png",
+    "peanut butter": "WhatsApp_Image_2026-04-20_at_4.21.09_PM__1_-removebg-preview.png",
+    nutella: "WhatsApp_Image_2026-04-20_at_4.21.08_PM-removebg-preview.png",
+    oreo: "WhatsApp_Image_2026-04-20_at_4.21.11_PM-removebg-preview.png",
+    coffee: "WhatsApp_Image_2026-04-20_at_4.21.09_PM-removebg-preview.png"
+};
+
+function setActive(card) {
+
+    if (!card) return;
+
+    activeCard = card;
+
+    cards.forEach(c => c.classList.remove("active"));
+    card.classList.add("active");
+
+    nameEl.textContent = card.dataset.name;
+    priceEl.textContent = card.dataset.price;
+
+    const flavor = card.dataset.flavor;
+    if (cupImages[flavor]) {
+        cup.src = cupImages[flavor];
+    }
+}
+
+function updateActive() {
+
+    const center = track.scrollLeft + track.clientWidth / 2;
+
+    let closest = null;
+    let minDist = Infinity;
+
+    cards.forEach(card => {
+
+        const cardCenter = card.offsetLeft + card.clientWidth / 2;
+        const dist = Math.abs(center - cardCenter);
+
+        if (dist < minDist) {
+            minDist = dist;
+            closest = card;
+        }
+    });
+
+    setActive(closest);
+}
+
+function smoothSnap() {
+    const center = track.scrollLeft + track.clientWidth / 2;
+
+    let closest = null;
+    let minDist = Infinity;
+
+    cards.forEach(card => {
+
+        const cardCenter = card.offsetLeft + card.clientWidth / 2;
+        const dist = Math.abs(center - cardCenter);
+
+        if (dist < minDist) {
+            minDist = dist;
+            closest = card;
+        }
+    });
+
+    if (closest) {
+        closest.scrollIntoView({
+            behavior: "smooth",
+            inline: "center",
+            block: "nearest"
+        });
+    }
+}
+
+track.addEventListener("scroll", () => {
+
+    window.clearTimeout(isScrolling);
+
+    updateActive();
+
+    isScrolling = setTimeout(() => {
+        smoothSnap(); 
+    }, 120);
+});
+
+track.addEventListener("wheel", (e) => {
+
+    e.preventDefault();
+
+    track.scrollBy({
+        left: e.deltaY,
+        behavior: "smooth"
+    });
+
+}, { passive: false });
+
+updateActive();
+
+</script>
+
+</body>
+</html>

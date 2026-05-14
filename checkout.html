@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+background: linear-gradient(135deg, #FFF9C4, #FFF176, #FFD54F);
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 40px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: forestgreen;
+}
+
+.nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: forestgreen;
+}
+
+.title {
+    text-align: center;
+    font-size: 40px;
+    color: #2e7d32;
+    margin: 20px 0;
+}
+
+.container {
+    width: 500px;
+    margin: auto;
+            background: linear-gradient(-135deg, #FFF555, #FFA500);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+.total {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: #2e7d32;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: forestgreen; 
+    color: yellow;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">F&D</div>
+    <nav class="nav">
+        <a href="index.html">HOME</a>
+<a href="mainmenu.html">MENU</a>
+        <a href="cart.html">CART</a>
+    </nav>
+</header>
+
+<div class="title">Checkout</div>
+
+<div class="container">
+
+    <div class="total" id="total">Total: Rs. 0</div>
+
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="phone" placeholder="Phone Number" required>
+    <textarea id="address" placeholder="Delivery Address"></textarea>
+
+    <button onclick="placeOrder()">Place Order</button>
+
+</div>
+
+<script>
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+const totalEl = document.getElementById("total");
+
+function calcTotal() {
+    let total = 0;
+
+    cart.forEach(item => {
+        total += item.price * item.qty;
+    });
+
+    totalEl.innerHTML = "Total: Rs. " + total;
+}
+
+function placeOrder() {
+
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let address = document.getElementById("address").value;
+
+    if (!name || !phone || !address) {
+        alert("Please fill all fields!");
+        return;
+    }
+
+    if (cart.length === 0) {
+        alert("Cart is empty!");
+        return;
+    }
+
+    localStorage.removeItem("cart");
+
+
+    window.location.href = "success.html";
+}
+
+calcTotal();
+
+</script>
+
+</body>
+</html>

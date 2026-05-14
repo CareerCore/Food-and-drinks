@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(-135deg, #FFF555, #FFA500);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: forestgreen;
+}
+
+.nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: forestgreen;
+}
+
+.title {
+    text-align: center;
+    font-size: 40px;
+    color: #2e7d32;
+    margin: 20px 0;
+}
+
+.category {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 35px;
+}
+
+.category h2 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.row {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.row::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    display: block;
+    min-width: 200px;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+
+    border-radius: 15px;
+    overflow: hidden;
+
+    text-decoration: none;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.name {
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">F&D</div>
+    <nav class="nav">
+        <a href="index.html">HOME</a>
+                <a href="mainmenu.html">MENU</a>
+        <a href="cart.html">CART</a>
+    </nav>
+</header>
+
+<div class="title">Our Menu </div>
+
+<div class="category">
+    <h2>Food</h2>
+    <div class="row">
+
+        <a href="burgers.html" class="card">
+            <img src="burger.jpeg">
+            <div class="name">Burger</div>
+        </a>
+
+        <a href="pizza.html" class="card">
+            <img src="pizza.jpeg">
+            <div class="name">Pizza</div>
+        </a>
+
+        <a href="sandwich.html" class="card">
+            <img src="sandwich.jpeg">
+            <div class="name">Sandwich</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="wings.jpeg">
+            <div class="name">Fried Chicken and Wings</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="wrap.jpeg">
+            <div class="name">Wraps and Rolls</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="fries.jpeg">
+            <div class="name">Fries and Snacks</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="hot dog.jpeg">
+            <div class="name">Hot Dogs</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="nuggets.jpeg">
+            <div class="name">Nuggets and Bites</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="pasta.jpeg">
+            <div class="name">Pasta</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="taco.jpeg">
+            <div class="name">Taco</div>
+        </a>
+
+    </div>
+</div>
+
+<div class="category">
+    <h2>Drinks</h2>
+    <div class="row">
+
+        <a href="mango-shake.html" class="card">
+            <img src="shake.jpeg">
+            <div class="name">Shakes</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="fresh juice.jpeg">
+            <div class="name">Fresh Juice</div>
+        </a>
+
+        <a href="banana-shake.html" class="card">
+            <img src="matcha.jpeg">
+            <div class="name">Matcha </div>
+        </a>
+
+         <a href="sandwich.html" class="card">
+            <img src="coffee.jpeg">
+            <div class="name">Coffee</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="smoothie.jpeg">
+            <div class="name">Smoothies</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="iced tea.jpeg">
+            <div class="name">Iced Teas</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="lemanade.jpeg">
+            <div class="name">Lemonade and Coolers</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="detox.jpeg">
+            <div class="name">Detox and Energy Drinks</div>
+        </a>
+
+    </div>
+</div>
+
+<div class="category">
+    <h2>Soda</h2>
+    <div class="row">
+
+        <a href="classicsoda.html" class="card">
+            <img src="classic soda.jpeg">
+            <div class="name">Classic Sparkling Soda</div>
+        </a>
+
+        <a href="fruitysoda.html" class="card">
+            <img src="fruity soda.jpeg">
+            <div class="name">Fruity Soda</div>
+        </a>
+
+        <a href="Italiansoda.html" class="card">
+            <img src="italian soda.jpeg">
+            <div class="name">Italian Soda</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="mocktail.jpeg">
+            <div class="name">Mocktail Soda</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="energy soda.jpeg">
+            <div class="name">Energy and Special Soda</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="fusion soda.jpeg">
+            <div class="name">Fusion Soda</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="refreshing soda.jpeg">
+            <div class="name">Refreshing Soda</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="citrus soda.jpeg">
+            <div class="name">Citrus Soda</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="premium soda.jpeg">
+            <div class="name">Premium Soda</div>
+        </a>
+
+         <a href="#" class="card">
+            <img src="herbal soda.jpeg">
+            <div class="name">Herbal Soda</div>
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>

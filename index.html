@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F&D</title>
+    <style>
+        .header {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 0px 60px;
+        }
+
+        h1 {
+            font-size: 55px;
+            margin-top: 50px;
+            font-family: fantasy;
+            color: #1E1E1E;
+        }
+
+        h2 {
+            font-size: 55px;
+            margin-left: 20px;
+            font-family: fantasy;
+            color: #1E1E1E;
+        }
+
+        .img {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            height: 600px;
+        }
+
+        .nav {
+            display: flex;
+            gap: 50px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .nav a {
+            color: forestgreen;
+            text-decoration: none;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: forestgreen;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .main {
+            height: 100vh;
+            background: linear-gradient(-135deg, #FFF555, #FFA500);
+            padding: 50px;
+            position: relative;
+        }
+
+        .category {
+            background: #FFFFFF;
+        }
+
+        .icon {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 100px;
+        }
+
+        .card {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            text-decoration: none;
+
+        }
+
+        .card span {
+            color: forestgreen;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 30px;
+            margin-top: 20px;
+        }
+
+        .card img {
+            width: 250px;
+            height: 250px;
+            border-radius: 500px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .card img {
+            transition: 0.3s;
+        }
+
+        .card img:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            background: #1E1E1E;
+            color: white;
+            padding: 40px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .footer-section {
+            margin: 20px;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            color: #FFF555;
+        }
+
+        .footer-section a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <span class="logo">
+            <p>F&D</p>
+        </span>
+
+        <nav class="nav">
+            <a href="index.html">HOME</a>
+            <a href="mainmenu.html">MENU</a>
+            <a href="cart.html">CART</a>
+            <a href="about.html">ABOUT US</a>
+        </nav>
+    </header>
+    <section class="main">
+        <h1>Taste the Moment. <br>Sip the Experience.</h1>
+        <p>Discover a curated selection of fresh food and handcrafted drinks <br> designed to match every mood. From
+            refreshing beverages to flavorful
+            <br>meals — enjoy taste reimagined.
+        </p>
+        <div class="box">
+            <img src="WhatsApp_Image_2026-04-12_at_2.10.13_AM-removebg-preview.png" alt="food image" class="img">
+        </div>
+    </section>
+    <section class="Category">
+        <h2>Explore Categories</h2>
+        <div class="icon">
+            <a href="foodmenu.html" class="card">
+                <img src="Untitled design.png" alt="food icon" class="food">
+                <span>FOOD</span>
+            </a>
+            <a href="drinkmenu.html" class="card">
+                <img src="Untitled design (1).png" alt="drinks icon" class="drinks">
+                <span>DRINKS</span>
+            </a>
+            <a href="sodamenu.html" class="card">
+                <img src="Screenshot 2026-04-12 221933.png" alt="soda icon" class="soda">
+                <span>SODA</span>
+            </a>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>F&D</h3>
+                <p>Taste the Moment. Sip the Experience.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a><br>
+                <a href="mainmenu.html">Menu</a><br>
+                <a href="cart.html">Cart</a><br>
+                <a href="about.html">About Us</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Support</h4>
+                <a href="">Contact Us</a><br>
+                <a href="#">FAQs</a><br>
+                <a href="#">Privacy Policy</a><br>
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="#">Facebook</a><br>
+                <a href="#">Instagram</a><br>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 F&D. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

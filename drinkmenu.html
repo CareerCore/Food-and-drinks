@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drinks Menu</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(-135deg, #FFF555, #FFA500);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: forestgreen;
+}
+
+.nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: forestgreen;
+}
+
+.title {
+    text-align: center;
+    font-size: 40px;
+    color: #2e7d32;
+    margin: 20px 0;
+}
+
+.menu {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(255,255,255,0.6); 
+    backdrop-filter: blur(10px);
+
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+
+    text-decoration: none;
+    color: inherit;
+
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.info {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.name {
+    font-size: 20px;
+    color: #333;
+
+
+}
+
+.desc {
+    font-size: 13px;
+    color: #555;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">F&D</div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="mainmenu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+
+    </nav>
+</header>
+
+<div class="title">Drinks Menu</div>
+
+<div class="menu">
+
+    <a href="shake.html" class="card">
+        <img src="shake.jpeg">
+        <div class="info">
+            <div class="name">Shakes</div>
+            <div class="desc">Creamy blended milkshakes with rich chocolate, vanilla, and fruit flavors.</div>
+        </div>
+    </a>
+
+    <a href="juices.html" class="card">
+        <img src="fresh juice.jpeg">
+        <div class="info">
+            <div class="name">Fresh Juice</div>
+            <div class="desc">Natural cold-pressed juices made from fresh seasonal fruits.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="matcha.jpeg">
+        <div class="info">
+            <div class="name">Matcha</div>
+            <div class="desc">Smooth earthy matcha drink with a light sweet and creamy taste.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="coffee.jpeg">
+        <div class="info">
+            <div class="name">Coffee</div>
+            <div class="desc">Strong aromatic coffee with rich roasted beans and bold flavor.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="smoothie.jpeg">
+        <div class="info">
+            <div class="name">Smoothies</div>
+            <div class="desc">Fresh fruit smoothies blended with banana, berries, and yogurt.</div>
+        </div>
+    </a>
+
+    
+
+    <a href="#" class="card">
+        <img src="iced tea.jpeg">
+        <div class="info">
+            <div class="name">Iced Teas</div>
+            <div class="desc">Refreshing iced tea with lemon, peach, and herbal flavors.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="lemanade.jpeg">
+        <div class="info">
+            <div class="name">Lemonade & Coolers</div>
+            <div class="desc">Zesty lemonade and chilled coolers with sweet citrus flavor.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="detox.jpeg">
+        <div class="info">
+            <div class="name">Detox & Energy Drinks</div>
+            <div class="desc">Healthy detox blends and energy drinks to refresh and boost stamina.</div>
+        </div>
+    </a>
+
+</div>
+
+</body>
+</html>

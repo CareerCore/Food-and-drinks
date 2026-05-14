@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soda Menu</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(-135deg, #FFF555, #FFA500);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: forestgreen;
+}
+
+.nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: forestgreen;
+}
+
+.title {
+    text-align: center;
+    font-size: 40px;
+    color: #2e7d32;
+    margin: 20px 0;
+}
+
+.menu {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(255,255,255,0.6); 
+    backdrop-filter: blur(10px);
+
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+
+    text-decoration: none;
+    color: inherit;
+
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.info {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.name {
+    font-size: 20px;
+    color: #333;
+
+
+}
+
+.desc {
+    font-size: 13px;
+    color: #555;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">F&D</div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="mainmenu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+
+    </nav>
+</header>
+
+<div class="title">Soda Menu</div>
+
+<div class="menu">
+
+    <a href="classicsoda.html" class="card">
+        <img src="classic soda.jpeg">
+        <div class="info">
+            <div class="name">Classic Sparkling Soda</div>
+            <div class="desc">Chilled fizzy soda with a smooth sweet classic cola-style taste.</div>
+        </div>
+    </a>
+
+    <a href="fruitysoda.html" class="card">
+        <img src="fruity soda.jpeg">
+        <div class="info">
+            <div class="name">Fruity Soda</div>
+            <div class="desc">Refreshing soda infused with mixed fruit flavors like apple, mango, and berry.</div>
+        </div>
+    </a>
+
+    <a href="Italiansoda.html" class="card">
+        <img src="italian soda.jpeg">
+        <div class="info">
+            <div class="name">Italian Soda</div>
+            <div class="desc">Creamy soda with flavored syrup and a smooth sparkling finish.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="mocktail.jpeg">
+        <div class="info">
+            <div class="name">Mocktail Soda</div>
+            <div class="desc">Premium fizzy mocktail blend with citrus and tropical fruit flavors.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="energy soda.jpeg">
+        <div class="info">
+            <div class="name">Energy & Special Soda</div>
+            <div class="desc">Boosting soda infused with energy mix and refreshing herbal extracts.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="fusion soda.jpeg">
+        <div class="info">
+            <div class="name">Fusion Soda</div>
+            <div class="desc">Unique blend of sweet and tangy flavors with a modern fizzy twist.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="refreshing soda.jpeg">
+        <div class="info">
+            <div class="name">Refreshing Soda</div>
+            <div class="desc">Light and crisp soda designed to cool you down instantly.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="citrus soda.jpeg">
+        <div class="info">
+            <div class="name">Citrus Soda</div>
+            <div class="desc">Sharp lemon and lime soda with a bold zesty kick.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="premium soda.jpeg">
+        <div class="info">
+            <div class="name">Premium Soda</div>
+            <div class="desc">High-quality sparkling soda with rich imported flavor essence.</div>
+        </div>
+    </a>
+
+    <a href="#" class="card">
+        <img src="herbal soda.jpeg">
+        <div class="info">
+            <div class="name">Herbal Soda</div>
+            <div class="desc">Natural herbal infused soda with a refreshing and healthy taste.</div>
+        </div>
+    </a>
+
+</div>
+
+</body>
+</html>

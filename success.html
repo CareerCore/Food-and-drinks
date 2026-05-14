@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Success</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+background: linear-gradient(135deg, #FFF9C4, #FFF176, #FFD54F);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    text-align: center;
+            background: linear-gradient(-135deg, #FFF555, #FFA500);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 450px;
+}
+
+.icon {
+    font-size: 60px;
+    color: forestgreen;
+}
+
+h1 {
+    color: #2e7d32;
+    margin-top: 10px;
+}
+
+p {
+    color: #444;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background: forestgreen;
+    color: yellow;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.total {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+    <div class="icon">✔</div>
+
+    <h1>Order Placed!</h1>
+
+    <p>Thank you for your order. Your order will delivered soon.</p>
+
+    <div class="total" id="total"></div>
+
+    <button onclick="goHome()">Back to Home</button>
+
+</div>
+
+<script>
+
+let lastOrder = JSON.parse(localStorage.getItem("lastOrder")) || null;
+
+const totalEl = document.getElementById("total");
+
+if (lastOrder) {
+    totalEl.innerHTML = "Total Paid: Rs. " + lastOrder;
+}
+
+function goHome() {
+    window.location.href = "index.html";
+}
+
+</script>
+
+</body>
+</html>
